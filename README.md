@@ -24,7 +24,7 @@ Terraform atom that provisions an AWS ElastiCache parameter group for customizin
 
 ```hcl
 module "redis_parameter_group" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-elasticache-parameter-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-elasticache-parameter-group-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "prod"
